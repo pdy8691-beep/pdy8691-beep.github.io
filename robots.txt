@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://pdy8691-beep.github.io/sitemap.xml
 Sitemap: https://pdy8691-beep.github.io/Doyeonpark/sitemap.xml
